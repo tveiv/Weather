@@ -2,10 +2,12 @@
 //
 
 #include <iostream>
-
+#include "XmlService.h"
 int main()
 {
-    std::cout << "Hello World!\n";
+    XmlService xs;
+    Weather w = xs.getWeather("input/weather.xml");
+    std::cout << w << std::endl;
 }
 
 // Запуск программы: CTRL+F5 или меню "Отладка" > "Запуск без отладки"
