@@ -6,7 +6,7 @@
 int main()
 {
     XmlService xs;
-    Weather w = xs.getWeather("input/weather.xml");
+    Weather w = xs.getWeather("weather.xml");
     std::cout << w << std::endl;
 }
 
